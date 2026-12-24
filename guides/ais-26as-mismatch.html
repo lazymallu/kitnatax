@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIS or Form 26AS mismatch: how to fix it</title>
+<meta name="description" content="TDS missing from Form 26AS, or AIS showing income that is wrong, duplicated or not yours? Who fixes what, how to give AIS feedback, and what the gap costs you. Plain English, with official links.">
+<link rel="canonical" href="https://kitnatax.pages.dev/guides/ais-26as-mismatch">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#1b1f3b">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KitnaTax">
+<meta property="og:title" content="AIS or Form 26AS doesn't match your salary or TDS? Here is the fix">
+<meta property="og:description" content="Who fixes a TDS gap, how to give AIS feedback, and what the mismatch costs you.">
+<meta property="og:url" content="https://kitnatax.pages.dev/guides/ais-26as-mismatch">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "My employer cut TDS but it is not in my Form 26AS. What do I do?", "acceptedAnswer": {"@type": "Answer", "text": "Ask your employer to file a revised (correction) TDS return with your correct PAN. Only the employer can fix it. Until then, your return can claim only the TDS that Form 26AS shows."}}, {"@type": "Question", "name": "AIS shows income that is not mine. How do I fix it?", "acceptedAnswer": {"@type": "Answer", "text": "Open AIS on the e-filing portal, choose the entry and give feedback, such as Information is denied or Information relates to other PAN/Year. Then report your actual income in your return."}}, {"@type": "Question", "name": "What is the difference between AIS and Form 26AS?", "acceptedAnswer": {"@type": "Answer", "text": "Form 26AS shows tax deducted or paid against your PAN, and TDS credit is given as per it. AIS is a wider list of your income and transactions, such as interest, dividends and share sales, reported by banks, employers and others."}}]}</script>
+<link rel="preload" href="../assets/fonts/mukta-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/fonts.css">
+<style>
+/* VOICE everyday help for a worried person: calm, exact, short
+   IDEA the letter itself: the guide reads like an annotated copy of the intimation, with a highlighter on what matters
+   PICTURE a drawn intimation summary with its three outcomes marked, then the steps for the one you pick
+   COLOUR same as the calculator: lavender-grey ground, white sheet, indigo ink, one yellow highlighter
+   TYPE Anek Latin for headings and figures, Mukta for text
+   LAYOUT one reading column up to 760px; the case picker and steps stay in that column on every width */
+:root{color-scheme:light dark;--bg:light-dark(#eceef6,#151729);--ink:light-dark(#1b1f3b,#e8e9f4);--panel:light-dark(#ffffff,#1f2238);--line:light-dark(#c9cde0,#373b5c);--mute:light-dark(#4f5476,#a9adc9);--hl:light-dark(#f7c948,#c99a12);--hlInk:#1b1f3b;--accInk:light-dark(#3a43b8,#a9b0ff);--good:light-dark(#1f7a4d,#6fd3a0);--bad:light-dark(#b3261e,#ff8f86)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Mukta,"Anek Latin",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--accInk);text-underline-offset:3px}
+.col{max-width:760px;margin:0 auto;padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.crumb{font-size:15px;margin:0 0 18px}
+h1,h2,h3,.amt{font-family:"Anek Latin",Mukta,"Anek Latin",system-ui,sans-serif}
+h1{font-size:clamp(32px,4.6vw,48px);font-weight:700;font-stretch:88%;line-height:1.04;letter-spacing:-.015em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:26px;font-weight:600;font-stretch:90%;line-height:1.15;margin:40px 0 10px;text-wrap:balance}
+h3{font-size:19px;font-weight:600;margin:0 0 4px}
+p{margin:0 0 12px}
+.answer{background:var(--panel);border-radius:6px;padding:18px 20px;border:1px solid var(--line)}
+.answer p:last-child{margin:0}
+mark{background:linear-gradient(transparent 14%,var(--hl) 14%,var(--hl) 88%,transparent 88%);color:var(--hlInk);padding:0 .1em}
+.sheet{background:var(--panel);border-radius:6px;padding:18px 20px;margin:18px 0;border:1px solid var(--line);font-size:15px}
+.sheet .head{display:flex;justify-content:space-between;gap:12px;color:var(--mute);border-bottom:1.5px dashed var(--line);padding-bottom:8px;margin-bottom:8px}
+.sheet .row{display:flex;align-items:baseline;gap:8px;padding:5px 0}
+.sheet .row::after{content:"";order:1;flex:1;border-bottom:2px dotted var(--line);transform:translateY(-4px)}
+.sheet .row b{order:2;white-space:nowrap;font-variant-numeric:tabular-nums}
+.sheet .row.key{font-weight:600}
+.sheet .row.key b{background:var(--hl);color:var(--hlInk);padding:0 6px;border-radius:3px}
+.sheet .cap{color:var(--mute);font-size:14px;margin:8px 0 0}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0 16px}
+.pick button{min-height:56px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);border-radius:8px;font:500 16px Mukta,"Anek Latin",system-ui,sans-serif;line-height:1.2;padding:6px 10px;cursor:pointer}
+.pick button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink);font-weight:700}
+.pick button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--accInk);outline-offset:2px}
+ol.steps{padding-left:24px;margin:8px 0 0}
+ol.steps li{margin-bottom:10px}
+ol.steps li::marker{font-family:"Anek Latin",sans-serif;font-weight:700}
+.path{font-weight:600;white-space:normal}
+.src{font-size:14px}
+.dl{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px 20px}
+.dl label{display:block;font-weight:500;font-size:15px;margin-bottom:4px}
+.dl input{min-height:44px;font:17px Mukta,"Anek Latin",system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid transparent;border-bottom:1.5px solid var(--line);border-radius:4px 4px 0 0;padding:6px 12px}
+.dates{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:12px;margin-top:14px}
+.dates div{font-size:14px;color:var(--mute);line-height:1.35}
+.dates b{display:block;font-family:"Anek Latin",sans-serif;font-size:22px;color:var(--ink);font-weight:600;margin-top:2px}
+.dates b.late{color:var(--bad)}
+.help{border-left:3px solid var(--hl);padding:4px 0 4px 16px}
+ul.src{padding-left:20px}
+footer{background:#1b1f3b;color:#eceef6;font-size:15px}
+footer a{color:#f7c948}
+footer .col{padding-block:28px}
+.foot{display:flex;flex-wrap:wrap;gap:8px 20px}
+.stale{background:var(--hl);color:var(--hlInk);padding:12px max(5vw,16px);font-size:16px;font-weight:500}
+.stale a{color:var(--hlInk)}
+.pick.four{grid-template-columns:repeat(auto-fit,minmax(10.5em,1fr))}
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:12px}
+.cmp input{width:100%}
+@media(max-width:600px){.pick{grid-template-columns:minmax(0,1fr)}.pick button{min-height:48px}}
+
+.topbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;max-width:760px;margin:0 auto;padding:14px max(5vw,16px) 0}.topbar .tb-home{font-family:"Anek Latin",Mukta,sans-serif;font-weight:700;font-size:22px;letter-spacing:-.01em;color:var(--ink);text-decoration:none}.topbar .tb-home span{font-family:Mukta,sans-serif;font-weight:400;font-size:16px;color:var(--mute);margin-left:8px}.topbar .tb-links{display:flex;gap:8px}.topbar .tb-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:22px;font-weight:600;font-size:16px;text-decoration:none;color:var(--ink);border:1.5px solid currentColor}.topbar .tb-links a.tb-guides{background:var(--hl);color:#1b1f3b;border-color:var(--hl)}.topbar .tb-links a[aria-current=page]{box-shadow:inset 0 0 0 1.5px #1b1f3b}.topbar a:focus-visible{outline:3px solid var(--accInk);outline-offset:2px}
+</style>
+</head>
+<body>
+<nav class="topbar" aria-label="Site"><a class="tb-home" href="../index.html">KitnaTax <span>kitna tax lagega?</span></a><span class="tb-links"><a href="../index.html">Calculator</a><a class="tb-guides" href="index.html">Guides</a></span></nav>
+<main class="col">
+  <p class="crumb"><a href="index.html">All guides</a></p>
+  <h1>AIS or Form 26AS doesn't match your salary or TDS? Here is the fix</h1>
+  <div class="answer">
+    <p><b>Short answer:</b> there are two different problems, with different fixes.</p>
+    <p>If <mark>tax cut from your salary is missing</mark> from Form 26AS, only your employer can fix it, by filing a corrected TDS return. If <mark>AIS shows income that is wrong or not yours</mark>, you fix it yourself by giving feedback on the portal.</p>
+  </div>
+
+  <h2>Step 1: open both statements</h2>
+  <p><b>AIS</b> (Annual Information Statement) lists your income and transactions as reported by your employer, banks, brokers and others. Log in and open <span class="path">e-File, Income Tax Returns, View Annual Information Statement (AIS)</span>, or the <b>AIS</b> tab. (<a href="https://www.incometaxindia.gov.in/documents/d/guest/form-168-faqs" rel="noopener">official FAQ</a>)</p>
+  <p><b>Form 26AS</b> shows tax deducted or paid against your PAN. Open <span class="path">e-File, Income Tax Returns, View Form 26AS</span>. It opens the TDS-CPC site, where you pick the year and view it. (<a href="https://www.incometaxindia.gov.in/tax-services/online-26as-e-filing-website" rel="noopener">official steps</a>)</p>
+  <p class="src">From tax year 2026-27, Form 26AS is called Form 168 and the menu says <span class="path">View Form 168</span>. Returns for earlier years still use Form 26AS.</p>
+
+  <h2>Step 2: pick what is wrong</h2>
+  <div class="pick four" role="group" aria-label="What is wrong">
+    <button type="button" data-case="tds" aria-pressed="true">TDS missing or lower than Form 16</button>
+    <button type="button" data-case="notmine" aria-pressed="false">Income in AIS is wrong or not mine</button>
+    <button type="button" data-case="dup" aria-pressed="false">Same income shown twice</button>
+    <button type="button" data-case="missed" aria-pressed="false">AIS shows income I left out</button>
+  </div>
+
+  <section data-show="tds">
+    <h3>Only your employer can fix this</h3>
+    <ol class="steps">
+      <li>Compare Part A of your Form 16 with Form 26AS, quarter by quarter. Note which quarter is short. The box below shows what the gap costs you.</li>
+      <li>Check the PAN on your Form 16. Reasons include a wrong PAN or the employer not filing its TDS return. (<a href="https://www.incometaxindia.gov.in/w/what-to-do-if-the-tds-credit-is-not-reflected-in-form-26as-" rel="noopener">official FAQ</a>)</li>
+      <li>Write to your employer's payroll or finance team. Ask them to file a <b>revised TDS return</b> for that quarter with your correct PAN. (<a href="https://www.incometax.gov.in/iec/foportal/help/e-filing-manage-tax-credit-mismatch-faq" rel="noopener">official FAQ</a>)</li>
+      <li><b>Ask soon, because there is a time limit.</b> An employer can correct a TDS return only within 2 years from the end of the tax year in which that return was due. Corrections for quarters up to October to December 2023 closed on 31 March 2026. (<a href="https://incometaxindia.gov.in/documents/d/guest/engnew-397_compressed" rel="noopener">official notice</a>)</li>
+      <li>Until it is fixed, your return can claim only the TDS that Form 26AS shows. A higher claim is not allowed in full. (<a href="https://www.incometax.gov.in/iec/foportal/help/e-filing-manage-tax-credit-mismatch-faq" rel="noopener">official FAQ</a>)</li>
+      <li>After you file, <span class="path">Services, Tax Credit Mismatch</span> compares your claim with Form 26AS. (<a href="https://www.incometax.gov.in/iec/foportal/help/how-to-manage-tax-credit-mismatch" rel="noopener">official manual</a>)</li>
+      <li>If your return was already processed with a smaller refund or a demand, file a rectification with <b>Tax credit mismatch correction</b> once the TDS shows up. See the <a href="intimation-143-1.html">143(1) guide</a>. (<a href="https://www.incometax.gov.in/iec/foportal/help/how-to-perform-rectification" rel="noopener">official manual</a>)</li>
+    </ol>
+  </section>
+
+  <section data-show="notmine" hidden>
+    <h3>Give feedback in AIS</h3>
+    <ol class="steps">
+      <li>In AIS, open the entry and click <b>Optional</b> in the Feedback column. The <b>Add Feedback</b> screen opens. (<a href="https://www.incometax.gov.in/iec/foportal/ais-faq" rel="noopener">official FAQ</a>)</li>
+      <li>Choose the option that fits: <b>Information is not fully correct</b> for a wrong amount, <b>Information relates to other PAN/Year</b> if it belongs to someone else or another year, or <b>Information is denied</b> if it is not yours at all. Some income types also offer <b>Income is not taxable</b>. (<a href="https://www.incometaxindia.gov.in/w/steps-to-submit-feedback-offline-" rel="noopener">official list</a>)</li>
+      <li>Submit. You get an acknowledgement, plus an email and SMS. The corrected value shows next to the reported one.</li>
+      <li>In your return, report your real income. AIS is a starting point, not the final word. (<a href="https://www.incometax.gov.in/iec/foportal/ais-faq" rel="noopener">official FAQ</a>)</li>
+    </ol>
+  </section>
+
+  <section data-show="dup" hidden>
+    <h3>Mark the copy as a duplicate</h3>
+    <ol class="steps">
+      <li>Find both entries. A duplicate means the same income has been reported more than once.</li>
+      <li>On the extra entry, give the feedback <b>Information is duplicate / included in other information</b>. (<a href="https://www.incometaxindia.gov.in/w/steps-to-submit-feedback-offline-" rel="noopener">official list</a>)</li>
+      <li>Count the income once in your return.</li>
+    </ol>
+  </section>
+
+  <section data-show="missed" hidden>
+    <h3>AIS is right: add the income</h3>
+    <ol class="steps">
+      <li>Common examples are savings or deposit interest, dividends and share sales. If the AIS entry is correct, you can give the feedback <b>Information is correct</b>. (<a href="https://www.incometaxindia.gov.in/w/steps-to-submit-feedback-offline-" rel="noopener">official list</a>)</li>
+      <li>If you have not filed yet, include it. The department expects your return to be complete even where AIS is not. (<a href="https://www.incometax.gov.in/iec/foportal/ais-faq" rel="noopener">official FAQ</a>)</li>
+      <li>If you already filed without it, file a <b>revised return</b> if the deadline for one has not passed. A mismatch left alone can lead to a notice or a demand later.</li>
+    </ol>
+  </section>
+
+  <h2>What the gap costs you</h2>
+  <div class="dl">
+    <div class="cmp">
+      <div><label for="f16">TDS on your Form 16 (Part A)</label><input id="f16" inputmode="numeric" autocomplete="off" placeholder="₹"></div>
+      <div><label for="as">TDS shown in Form 26AS</label><input id="as" inputmode="numeric" autocomplete="off" placeholder="₹"></div>
+    </div>
+    <div class="dates" id="gap" aria-live="polite"></div>
+  </div>
+  <p class="src" style="margin-top:8px">Credit is given as per Form 26AS, so any shortfall comes off your refund or adds to tax due until your employer corrects it. (<a href="https://www.incometax.gov.in/iec/foportal/help/e-filing-manage-tax-credit-mismatch-faq" rel="noopener">official FAQ</a>)</p>
+
+  <h2>When to get help</h2>
+  <p class="help">Get a chartered accountant or a filing service if your employer will not correct the TDS return, if AIS shows large transactions you know nothing about (this can mean someone is misusing your PAN), or if a notice arrives asking you to explain a mismatch.</p>
+
+  <h2>Official sources</h2>
+  <ul class="src">
+    <li><a href="https://www.incometax.gov.in/iec/foportal/ais-faq" rel="noopener">FAQs on AIS</a></li>
+    <li><a href="https://www.incometaxindia.gov.in/w/steps-to-submit-feedback-offline-" rel="noopener">AIS feedback options</a></li>
+    <li><a href="https://www.incometaxindia.gov.in/tax-services/online-26as-e-filing-website" rel="noopener">How to view Form 26AS and Form 168</a></li>
+    <li><a href="https://www.incometaxindia.gov.in/documents/d/guest/form-168-faqs" rel="noopener">Form 168 FAQs</a></li>
+    <li><a href="https://incometaxindia.gov.in/documents/d/guest/engnew-397_compressed" rel="noopener">Time limit for correcting TDS returns</a></li>
+    <li><a href="https://www.incometax.gov.in/iec/foportal/help/e-filing-manage-tax-credit-mismatch-faq" rel="noopener">Tax credit mismatch FAQs</a></li>
+    <li><a href="https://www.incometax.gov.in/iec/foportal/help/how-to-manage-tax-credit-mismatch" rel="noopener">Tax credit mismatch, user manual</a></li>
+    <li><a href="https://eportal.incometax.gov.in/iec/foservices/#/login" rel="noopener">Log in to the e-filing portal</a></li>
+  </ul>
+  <p class="src">Last checked 30 November 2026. This guide covers returns for years before April 2026, filed under the Income-tax Act, 1961.</p>
+</main>
+<footer><div class="col">
+  <p id="fresh">Loading tax rules.</p>
+  <p><b>Not official advice.</b> This guide explains the department's published steps in plain English. KitnaTax is not affiliated with the Income Tax Department. Always follow the instructions on the portal and in any letter you receive, and file only on <a href="https://www.incometax.gov.in/iec/foportal/" rel="noopener">incometax.gov.in</a>.</p>
+  <p class="foot"><a href="../index.html">Calculator</a> <a href="../privacy.html">Privacy</a> <a href="../disclaimer.html">Disclaimer</a> <a href="#" data-report>Report an error</a></p>
+</div></footer>
+<script src="../assets/site.js"></script>
+<script>
+{
+  const btns = [...document.querySelectorAll('.pick button')];
+  const secs = [...document.querySelectorAll('[data-show]')];
+  const show = c => {
+    btns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.case === c)));
+    secs.forEach(s => { s.hidden = s.dataset.show !== c; });
+  };
+  btns.forEach(b => b.addEventListener('click', () => show(b.dataset.case)));
+
+  // Rupees typed with commas, spaces or a ₹ sign; anything else counts as blank.
+  const num = v => { const s = String(v ?? '').replace(/[₹,\s]/g, ''); if (!/^\d{1,12}(\.\d+)?$/.test(s)) return null; return Math.round(+s); };
+  const inr = v => '₹' + v.toLocaleString('en-IN');
+  function gap(f16, as) {
+    const a = num(f16), b = num(as);
+    if (a === null || b === null) return null;
+    return { f16: a, as: b, diff: a - b };
+  }
+  const f = document.getElementById('f16'), t = document.getElementById('as'), out = document.getElementById('gap');
+  function render() {
+    const g = gap(f.value, t.value);
+    if (!g) { out.innerHTML = '<div>Enter both figures to see the difference.</div>'; return; }
+    if (g.diff > 0) out.innerHTML = `<div>Missing from Form 26AS<b class="late">${inr(g.diff)}</b>Your refund is ${inr(g.diff)} smaller, or your tax due ${inr(g.diff)} higher, until your employer fixes it</div>`;
+    else if (g.diff < 0) out.innerHTML = `<div>Form 26AS shows more by<b>${inr(-g.diff)}</b>Check for TDS from another source, such as a bank or an earlier employer, and claim only what belongs to you</div>`;
+    else out.innerHTML = '<div>They match<b>No gap</b>If the department still shows a mismatch, compare quarter by quarter</div>';
+  }
+  f.addEventListener('input', render); t.addEventListener('input', render);
+  render();
+  window.__gap = gap;
+}
+</script>
+</body>
+</html>
