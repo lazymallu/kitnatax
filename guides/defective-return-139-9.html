@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Defective return notice u/s 139(9): what to do</title>
+<meta name="description" content="Got a defective return notice under section 139(9)? What it means, the 15-day deadline, how to agree and upload a corrected return or disagree, and what happens if you ignore it. Plain English, with official links.">
+<link rel="canonical" href="https://kitnatax.pages.dev/guides/defective-return-139-9">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#1b1f3b">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KitnaTax">
+<meta property="og:title" content="Got a defective return notice under section 139(9)? Here is what to do">
+<meta property="og:description" content="What the notice means, your 15-day deadline, and how to fix or dispute the defect.">
+<meta property="og:url" content="https://kitnatax.pages.dev/guides/defective-return-139-9">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long do I have to reply to a defective return notice under section 139(9)?", "acceptedAnswer": {"@type": "Answer", "text": "15 days from the date you receive the notice, or the time given in the notice."}}, {"@type": "Question", "name": "What happens if I do not reply to a 139(9) notice?", "acceptedAnswer": {"@type": "Answer", "text": "Your return may be treated as invalid, as if you never filed it. That can mean interest, a penalty, losses you cannot carry forward and some exemptions you lose."}}, {"@type": "Question", "name": "How do I reply to a defective return notice?", "acceptedAnswer": {"@type": "Answer", "text": "Log in to the e-filing portal, go to Pending Actions, e-Proceedings, open the notice and click Submit Response. Choose Agree and upload a corrected return, or Disagree and give your reason."}}]}</script>
+<link rel="preload" href="../assets/fonts/mukta-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/fonts.css">
+<style>
+/* VOICE everyday help for a worried person: calm, exact, short
+   IDEA the letter itself: the guide reads like an annotated copy of the intimation, with a highlighter on what matters
+   PICTURE a drawn intimation summary with its three outcomes marked, then the steps for the one you pick
+   COLOUR same as the calculator: lavender-grey ground, white sheet, indigo ink, one yellow highlighter
+   TYPE Anek Latin for headings and figures, Mukta for text
+   LAYOUT one reading column up to 760px; the case picker and steps stay in that column on every width */
+:root{color-scheme:light dark;--bg:light-dark(#eceef6,#151729);--ink:light-dark(#1b1f3b,#e8e9f4);--panel:light-dark(#ffffff,#1f2238);--line:light-dark(#c9cde0,#373b5c);--mute:light-dark(#4f5476,#a9adc9);--hl:light-dark(#f7c948,#c99a12);--hlInk:#1b1f3b;--accInk:light-dark(#3a43b8,#a9b0ff);--good:light-dark(#1f7a4d,#6fd3a0);--bad:light-dark(#b3261e,#ff8f86)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Mukta,"Anek Latin",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--accInk);text-underline-offset:3px}
+.col{max-width:760px;margin:0 auto;padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.crumb{font-size:15px;margin:0 0 18px}
+h1,h2,h3,.amt{font-family:"Anek Latin",Mukta,"Anek Latin",system-ui,sans-serif}
+h1{font-size:clamp(32px,4.6vw,48px);font-weight:700;font-stretch:88%;line-height:1.04;letter-spacing:-.015em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:26px;font-weight:600;font-stretch:90%;line-height:1.15;margin:40px 0 10px;text-wrap:balance}
+h3{font-size:19px;font-weight:600;margin:0 0 4px}
+p{margin:0 0 12px}
+.answer{background:var(--panel);border-radius:6px;padding:18px 20px;border:1px solid var(--line)}
+.answer p:last-child{margin:0}
+mark{background:linear-gradient(transparent 14%,var(--hl) 14%,var(--hl) 88%,transparent 88%);color:var(--hlInk);padding:0 .1em}
+.sheet{background:var(--panel);border-radius:6px;padding:18px 20px;margin:18px 0;border:1px solid var(--line);font-size:15px}
+.sheet .head{display:flex;justify-content:space-between;gap:12px;color:var(--mute);border-bottom:1.5px dashed var(--line);padding-bottom:8px;margin-bottom:8px}
+.sheet .row{display:flex;align-items:baseline;gap:8px;padding:5px 0}
+.sheet .row::after{content:"";order:1;flex:1;border-bottom:2px dotted var(--line);transform:translateY(-4px)}
+.sheet .row b{order:2;white-space:nowrap;font-variant-numeric:tabular-nums}
+.sheet .row.key{font-weight:600}
+.sheet .row.key b{background:var(--hl);color:var(--hlInk);padding:0 6px;border-radius:3px}
+.sheet .cap{color:var(--mute);font-size:14px;margin:8px 0 0}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0 16px}
+.pick button{min-height:56px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);border-radius:8px;font:500 16px Mukta,"Anek Latin",system-ui,sans-serif;line-height:1.2;padding:6px 10px;cursor:pointer}
+.pick button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink);font-weight:700}
+.pick button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--accInk);outline-offset:2px}
+ol.steps{padding-left:24px;margin:8px 0 0}
+ol.steps li{margin-bottom:10px}
+ol.steps li::marker{font-family:"Anek Latin",sans-serif;font-weight:700}
+.path{font-weight:600;white-space:normal}
+.src{font-size:14px}
+.dl{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px 20px}
+.dl label{display:block;font-weight:500;font-size:15px;margin-bottom:4px}
+.dl input{min-height:44px;font:17px Mukta,"Anek Latin",system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid transparent;border-bottom:1.5px solid var(--line);border-radius:4px 4px 0 0;padding:6px 12px}
+.dates{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:12px;margin-top:14px}
+.dates div{font-size:14px;color:var(--mute);line-height:1.35}
+.dates b{display:block;font-family:"Anek Latin",sans-serif;font-size:22px;color:var(--ink);font-weight:600;margin-top:2px}
+.dates b.late{color:var(--bad)}
+.help{border-left:3px solid var(--hl);padding:4px 0 4px 16px}
+ul.src{padding-left:20px}
+footer{background:#1b1f3b;color:#eceef6;font-size:15px}
+footer a{color:#f7c948}
+footer .col{padding-block:28px}
+.foot{display:flex;flex-wrap:wrap;gap:8px 20px}
+.stale{background:var(--hl);color:var(--hlInk);padding:12px max(5vw,16px);font-size:16px;font-weight:500}
+.stale a{color:var(--hlInk)}
+.pick.four{grid-template-columns:repeat(auto-fit,minmax(10.5em,1fr))}
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:12px}
+.cmp input{width:100%}
+@media(max-width:600px){.pick{grid-template-columns:minmax(0,1fr)}.pick button{min-height:48px}}
+
+.topbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;max-width:760px;margin:0 auto;padding:14px max(5vw,16px) 0}.topbar .tb-home{font-family:"Anek Latin",Mukta,sans-serif;font-weight:700;font-size:22px;letter-spacing:-.01em;color:var(--ink);text-decoration:none}.topbar .tb-home span{font-family:Mukta,sans-serif;font-weight:400;font-size:16px;color:var(--mute);margin-left:8px}.topbar .tb-links{display:flex;gap:8px}.topbar .tb-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:22px;font-weight:600;font-size:16px;text-decoration:none;color:var(--ink);border:1.5px solid currentColor}.topbar .tb-links a.tb-guides{background:var(--hl);color:#1b1f3b;border-color:var(--hl)}.topbar .tb-links a[aria-current=page]{box-shadow:inset 0 0 0 1.5px #1b1f3b}.topbar a:focus-visible{outline:3px solid var(--accInk);outline-offset:2px}
+</style>
+</head>
+<body>
+<nav class="topbar" aria-label="Site"><a class="tb-home" href="../index.html">KitnaTax <span>kitna tax lagega?</span></a><span class="tb-links"><a href="../index.html">Calculator</a><a class="tb-guides" href="index.html">Guides</a></span></nav>
+<main class="col">
+  <p class="crumb"><a href="index.html">All guides</a></p>
+  <h1>Got a defective return notice under section 139(9)? Here is what to do</h1>
+  <div class="answer">
+    <p><b>Short answer:</b> the department found something incomplete or inconsistent in your return. You have <mark>15 days from receiving the notice</mark>, or the time the notice gives, to fix it or explain why it is not a defect.</p>
+    <p>If you do nothing, <mark>your return may be treated as invalid</mark>, as if you never filed it. (<a href="https://www.incometax.gov.in/iec/foportal/faqs/response-defective-notice-1399" rel="noopener">official FAQ</a>)</p>
+  </div>
+
+  <h2>Step 1: read the notice</h2>
+  <p>The notice comes by email to your registered address or by post, and you can see it after logging in. (<a href="https://www.incometax.gov.in/iec/foportal/faqs/response-defective-notice-1399" rel="noopener">official FAQ</a>)</p>
+  <p>Open <span class="path">Pending Actions, e-Proceedings</span>, click <b>Self</b>, then <b>View Notice</b> next to the defective notice. Click <b>Notice/Letter pdf</b> to read the defect described. (<a href="https://www.incometax.gov.in/iec/foportal/help/respond-to-e-proceedings" rel="noopener">official manual</a>)</p>
+
+  <h2>Step 2: work out your deadline</h2>
+  <div class="dl">
+    <label for="d">Date you received the notice</label>
+    <input type="date" id="d">
+    <div class="dates" id="dates" aria-live="polite"></div>
+  </div>
+  <p class="src" style="margin-top:8px">15 days from receiving it, unless the notice gives a different period. Go by the notice. (<a href="https://www.incometax.gov.in/iec/foportal/faqs/response-defective-notice-1399" rel="noopener">official FAQ</a>)</p>
+
+  <h2>Step 3: pick your situation</h2>
+  <div class="pick four" role="group" aria-label="Your situation">
+    <button type="button" data-case="agree" aria-pressed="true">The defect is real</button>
+    <button type="button" data-case="disagree" aria-pressed="false">The defect is wrong</button>
+    <button type="button" data-case="fresh" aria-pressed="false">The filing deadline for the year has not passed</button>
+    <button type="button" data-case="late" aria-pressed="false">I missed the deadline</button>
+  </div>
+
+  <section data-show="agree">
+    <h3>Agree and upload a corrected return</h3>
+    <ol class="steps">
+      <li>Fix the problem the notice names in a corrected return, and save it as a JSON file.</li>
+      <li>In <span class="path">Pending Actions, e-Proceedings, Self</span>, open the notice and click <b>Submit Response</b>. (<a href="https://www.incometax.gov.in/iec/foportal/help/respond-to-e-proceedings" rel="noopener">official manual</a>)</li>
+      <li>Choose <b>Agree</b>. Pick the mode of response, select the ITR type and upload the corrected JSON file. (<a href="https://www.incometax.gov.in/iec/foportal/help/respond-to-e-proceedings" rel="noopener">official manual</a>)</li>
+      <li>Check the corrected return carefully. Once submitted, a response cannot be changed or withdrawn. (<a href="https://www.incometax.gov.in/iec/foportal/faqs/response-defective-notice-1399" rel="noopener">official FAQ</a>)</li>
+      <li>Tick the declaration and click <b>Submit</b>. Note the Transaction ID. A confirmation also goes to your registered email. (<a href="https://www.incometax.gov.in/iec/foportal/help/respond-to-e-proceedings" rel="noopener">official manual</a>)</li>
+    </ol>
+  </section>
+
+  <section data-show="disagree" hidden>
+    <h3>Disagree and give your reason</h3>
+    <ol class="steps">
+      <li>Read the defect against your return. Many defects are about TDS: for example, TDS claimed without the income it was cut on, or receipts in Form 26AS higher than the receipts you reported. See the <a href="ais-26as-mismatch.html">AIS and 26AS guide</a>. (<a href="https://www.incometax.gov.in/iec/foportal/faqs/response-defective-notice-1399" rel="noopener">official FAQ</a>)</li>
+      <li>In <span class="path">Pending Actions, e-Proceedings, Self</span>, open the notice and click <b>Submit Response</b>. (<a href="https://www.incometax.gov.in/iec/foportal/help/respond-to-e-proceedings" rel="noopener">official manual</a>)</li>
+      <li>Choose <b>Disagree</b> and write a short, factual reason. Name the schedule or figure that shows the return is right. (<a href="https://www.incometax.gov.in/iec/foportal/help/respond-to-e-proceedings" rel="noopener">official manual</a>)</li>
+      <li>Tick the declaration and click <b>Submit</b>. Note the Transaction ID. (<a href="https://www.incometax.gov.in/iec/foportal/help/respond-to-e-proceedings" rel="noopener">official manual</a>)</li>
+      <li>Your response cannot be changed later, so if you are unsure, get help first. (<a href="https://www.incometax.gov.in/iec/foportal/faqs/response-defective-notice-1399" rel="noopener">official FAQ</a>)</li>
+    </ol>
+  </section>
+
+  <section data-show="fresh" hidden>
+    <h3>You can also file a revised return</h3>
+    <ol class="steps">
+      <li>If the last date to file a return for that year has not passed, you can file a fresh or revised return instead of replying to the notice. (<a href="https://www.incometax.gov.in/iec/foportal/faqs/response-defective-notice-1399" rel="noopener">official FAQ</a>)</li>
+      <li>Fix the defect the notice names in that return, and e-verify it.</li>
+      <li>Once that last date has passed, you must reply to the notice. (<a href="https://www.incometax.gov.in/iec/foportal/faqs/response-defective-notice-1399" rel="noopener">official FAQ</a>)</li>
+    </ol>
+  </section>
+
+  <section data-show="late" hidden>
+    <h3>Act now</h3>
+    <ol class="steps">
+      <li>Log in and check <span class="path">Pending Actions, e-Proceedings</span>. Note whether the notice still shows <b>Submit Response</b>.</li>
+      <li>If your return is treated as invalid, it counts as not filed for that year. That can bring interest and a penalty, and you may lose the right to carry forward losses and some exemptions. (<a href="https://www.incometax.gov.in/iec/foportal/faqs/response-defective-notice-1399" rel="noopener">official FAQ</a>)</li>
+      <li>Get a chartered accountant or a filing service to look at your options for that year, as soon as you can.</li>
+    </ol>
+  </section>
+
+  <h2>Common defects</h2>
+  <p>The department lists these among the usual reasons. (<a href="https://www.incometax.gov.in/iec/foportal/faqs/response-defective-notice-1399" rel="noopener">official FAQ</a>)</p>
+  <ul>
+    <li>TDS claimed, but the income it was cut on is not reported.</li>
+    <li>Receipts in Form 26AS, on which TDS is claimed, are higher than the receipts reported in the return.</li>
+    <li>Gross total income shown as nil, but tax worked out and paid.</li>
+    <li>The name in the return does not match the PAN records.</li>
+    <li>Business or professional income reported without a balance sheet and profit and loss account.</li>
+  </ul>
+
+  <h2>When to get help</h2>
+  <p class="help">Get a chartered accountant or a filing service if you do not understand the defect, if you have business income or losses to carry forward, or if you missed the deadline. You can also let someone else respond for you by authorising them on the portal. (<a href="https://www.incometax.gov.in/iec/foportal/faqs/response-defective-notice-1399" rel="noopener">official FAQ</a>)</p>
+
+  <h2>Official sources</h2>
+  <ul class="src">
+    <li><a href="https://www.incometax.gov.in/iec/foportal/faqs/response-defective-notice-1399" rel="noopener">Response to defective notice 139(9), FAQs</a></li>
+    <li><a href="https://www.incometax.gov.in/iec/foportal/help/respond-to-e-proceedings" rel="noopener">e-Proceedings user manual</a></li>
+    <li><a href="https://eportal.incometax.gov.in/iec/foservices/#/login" rel="noopener">Log in to the e-filing portal</a></li>
+  </ul>
+  <p class="src">Last checked 24 December 2026. This guide covers returns for years before April 2026, filed under the Income-tax Act, 1961.</p>
+</main>
+<footer><div class="col">
+  <p id="fresh">Loading tax rules.</p>
+  <p><b>Not official advice.</b> This guide explains the department's published steps in plain English. KitnaTax is not affiliated with the Income Tax Department. Always follow the instructions on the portal and in any letter you receive, and file only on <a href="https://www.incometax.gov.in/iec/foportal/" rel="noopener">incometax.gov.in</a>.</p>
+  <p class="foot"><a href="../index.html">Calculator</a> <a href="../privacy.html">Privacy</a> <a href="../disclaimer.html">Disclaimer</a> <a href="#" data-report>Report an error</a></p>
+</div></footer>
+<script src="../assets/site.js"></script>
+<script>
+{
+  const btns = [...document.querySelectorAll('.pick button')];
+  const secs = [...document.querySelectorAll('[data-show]')];
+  const show = c => {
+    btns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.case === c)));
+    secs.forEach(s => { s.hidden = s.dataset.show !== c; });
+  };
+  btns.forEach(b => b.addEventListener('click', () => show(b.dataset.case)));
+
+  const fmt = d => d.toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
+  // Reply due 15 days after the notice is received, unless the notice gives another period.
+  function due(iso, today) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
+    if (!m) return null;
+    const d = new Date(+m[1], +m[2] - 1, +m[3]);
+    if (isNaN(d) || d.getMonth() !== +m[2] - 1) return null;
+    const by = new Date(d); by.setDate(by.getDate() + 15);
+    return { by, days: Math.round((by - today) / 864e5), future: d > today };
+  }
+  const inp = document.getElementById('d'), out = document.getElementById('dates');
+  function render() {
+    const r = due(inp.value, new Date(new Date().toDateString()));
+    if (!r) { out.innerHTML = '<div>Enter the date you received the notice to see your deadline.</div>'; return; }
+    if (r.future) { out.innerHTML = '<div>That date is in the future. Use the date the notice reached you.</div>'; return; }
+    const left = r.days > 0 ? `${r.days} day${r.days === 1 ? '' : 's'} left` : r.days === 0 ? 'Today is the last day' : 'Passed: see "I missed the deadline" below';
+    out.innerHTML = `<div>Reply by<b class="${r.days < 0 ? 'late' : ''}">${fmt(r.by)}</b>${left}</div>`;
+  }
+  inp.addEventListener('input', render);
+  render();
+  window.__due = due;
+}
+</script>
+</body>
+</html>

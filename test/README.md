@@ -7,6 +7,8 @@ Run all of these before every release (GitHub runs them automatically on every p
   node test/guides-index.js        guides list: every guide listed, Guides button on every page, links resolve
   node test/refund-guide.js        refund guide: status picker, processing-deadline edge dates, junk dates, official links only
   node test/ais-guide.js           AIS/26AS guide: case picker, Form 16 vs 26AS gap box, junk input, official links only
+  node test/defective-guide.js     139(9) guide: situation picker, 15-day reply date edges, junk dates, official links only
+  node test/demand-guide.js        tax demand guide: situation picker, 30-day date, 1% a month interest at edges, junk input
   node test/ui.js                  5,600 rapid junk keystrokes through the calculator page
 Page tests need jsdom: npm install --no-save jsdom@24.1.3
   node test/browser-audit.js       real Chromium: 3 widths, dark mode, accessibility (axe), keyboard, slow network, offline

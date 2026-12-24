@@ -30,6 +30,10 @@ jobs:
         run: node test/refund-guide.js
       - name: AIS and 26AS guide tests
         run: node test/ais-guide.js
+      - name: Defective return guide tests
+        run: node test/defective-guide.js
+      - name: Tax demand guide tests
+        run: node test/demand-guide.js
       - name: Guides list and top bar
         run: node test/guides-index.js
       - name: Page stress test
