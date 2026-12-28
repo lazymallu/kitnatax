@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Notice under section 148 or 148A: reassessment explained</title>
+<meta name="description" content="Got a reassessment notice under section 148A or 148? What it means, how to reply to the show-cause notice, the deadline to file the return, and how far back the department can go. Plain English, with official links.">
+<link rel="canonical" href="https://kitnatax.pages.dev/guides/reassessment-148">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#1b1f3b">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KitnaTax">
+<meta property="og:title" content="Got a notice under section 148 or 148A? Here is what to do">
+<meta property="og:description" content="Reply to the show-cause notice, file the return on time, and know how far back it can go.">
+<meta property="og:url" content="https://kitnatax.pages.dev/guides/reassessment-148">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a notice under section 148A?", "acceptedAnswer": {"@type": "Answer", "text": "A show-cause notice. The Assessing Officer has information that some income may have escaped assessment and gives you a chance to explain, within the time set in the notice, before deciding whether to issue a notice under section 148."}}, {"@type": "Question", "name": "How long do I have to file a return after a section 148 notice?", "acceptedAnswer": {"@type": "Answer", "text": "The period set in the notice, which cannot be more than 3 months from the end of the month in which the notice was issued."}}, {"@type": "Question", "name": "How far back can a section 148 notice go?", "acceptedAnswer": {"@type": "Answer", "text": "For notices from 1 September 2024: within 3 years and 3 months from the end of the assessment year, or 5 years and 3 months if the income that escaped is Rs 50 lakh or more."}}]}</script>
+<link rel="preload" href="../assets/fonts/mukta-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/fonts.css">
+<style>
+/* VOICE everyday help for a worried person: calm, exact, short
+   IDEA the letter itself: the guide reads like an annotated copy of the intimation, with a highlighter on what matters
+   PICTURE a drawn intimation summary with its three outcomes marked, then the steps for the one you pick
+   COLOUR same as the calculator: lavender-grey ground, white sheet, indigo ink, one yellow highlighter
+   TYPE Anek Latin for headings and figures, Mukta for text
+   LAYOUT one reading column up to 760px; the case picker and steps stay in that column on every width */
+:root{color-scheme:light dark;--bg:light-dark(#eceef6,#151729);--ink:light-dark(#1b1f3b,#e8e9f4);--panel:light-dark(#ffffff,#1f2238);--line:light-dark(#c9cde0,#373b5c);--mute:light-dark(#4f5476,#a9adc9);--hl:light-dark(#f7c948,#c99a12);--hlInk:#1b1f3b;--accInk:light-dark(#3a43b8,#a9b0ff);--good:light-dark(#1f7a4d,#6fd3a0);--bad:light-dark(#b3261e,#ff8f86)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Mukta,"Anek Latin",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--accInk);text-underline-offset:3px}
+.col{max-width:760px;margin:0 auto;padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.crumb{font-size:15px;margin:0 0 18px}
+h1,h2,h3,.amt{font-family:"Anek Latin",Mukta,"Anek Latin",system-ui,sans-serif}
+h1{font-size:clamp(32px,4.6vw,48px);font-weight:700;font-stretch:88%;line-height:1.04;letter-spacing:-.015em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:26px;font-weight:600;font-stretch:90%;line-height:1.15;margin:40px 0 10px;text-wrap:balance}
+h3{font-size:19px;font-weight:600;margin:0 0 4px}
+p{margin:0 0 12px}
+.answer{background:var(--panel);border-radius:6px;padding:18px 20px;border:1px solid var(--line)}
+.answer p:last-child{margin:0}
+mark{background:linear-gradient(transparent 14%,var(--hl) 14%,var(--hl) 88%,transparent 88%);color:var(--hlInk);padding:0 .1em}
+.sheet{background:var(--panel);border-radius:6px;padding:18px 20px;margin:18px 0;border:1px solid var(--line);font-size:15px}
+.sheet .head{display:flex;justify-content:space-between;gap:12px;color:var(--mute);border-bottom:1.5px dashed var(--line);padding-bottom:8px;margin-bottom:8px}
+.sheet .row{display:flex;align-items:baseline;gap:8px;padding:5px 0}
+.sheet .row::after{content:"";order:1;flex:1;border-bottom:2px dotted var(--line);transform:translateY(-4px)}
+.sheet .row b{order:2;white-space:nowrap;font-variant-numeric:tabular-nums}
+.sheet .row.key{font-weight:600}
+.sheet .row.key b{background:var(--hl);color:var(--hlInk);padding:0 6px;border-radius:3px}
+.sheet .cap{color:var(--mute);font-size:14px;margin:8px 0 0}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0 16px}
+.pick button{min-height:56px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);border-radius:8px;font:500 16px Mukta,"Anek Latin",system-ui,sans-serif;line-height:1.2;padding:6px 10px;cursor:pointer}
+.pick button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink);font-weight:700}
+.pick button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--accInk);outline-offset:2px}
+ol.steps{padding-left:24px;margin:8px 0 0}
+ol.steps li{margin-bottom:10px}
+ol.steps li::marker{font-family:"Anek Latin",sans-serif;font-weight:700}
+.path{font-weight:600;white-space:normal}
+.src{font-size:14px}
+.dl{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px 20px}
+.dl label{display:block;font-weight:500;font-size:15px;margin-bottom:4px}
+.dl input{min-height:44px;font:17px Mukta,"Anek Latin",system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid transparent;border-bottom:1.5px solid var(--line);border-radius:4px 4px 0 0;padding:6px 12px}
+.dates{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:12px;margin-top:14px}
+.dates div{font-size:14px;color:var(--mute);line-height:1.35}
+.dates b{display:block;font-family:"Anek Latin",sans-serif;font-size:22px;color:var(--ink);font-weight:600;margin-top:2px}
+.dates b.late{color:var(--bad)}
+.help{border-left:3px solid var(--hl);padding:4px 0 4px 16px}
+ul.src{padding-left:20px}
+footer{background:#1b1f3b;color:#eceef6;font-size:15px}
+footer a{color:#f7c948}
+footer .col{padding-block:28px}
+.foot{display:flex;flex-wrap:wrap;gap:8px 20px}
+.stale{background:var(--hl);color:var(--hlInk);padding:12px max(5vw,16px);font-size:16px;font-weight:500}
+.stale a{color:var(--hlInk)}
+.pick.four{grid-template-columns:repeat(auto-fit,minmax(10.5em,1fr))}
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:12px}
+.cmp input{width:100%}
+@media(max-width:600px){.pick{grid-template-columns:minmax(0,1fr)}.pick button{min-height:48px}}
+
+.topbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;max-width:760px;margin:0 auto;padding:14px max(5vw,16px) 0}.topbar .tb-home{font-family:"Anek Latin",Mukta,sans-serif;font-weight:700;font-size:22px;letter-spacing:-.01em;color:var(--ink);text-decoration:none}.topbar .tb-home span{font-family:Mukta,sans-serif;font-weight:400;font-size:16px;color:var(--mute);margin-left:8px}.topbar .tb-links{display:flex;gap:8px}.topbar .tb-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:22px;font-weight:600;font-size:16px;text-decoration:none;color:var(--ink);border:1.5px solid currentColor}.topbar .tb-links a.tb-guides{background:var(--hl);color:#1b1f3b;border-color:var(--hl)}.topbar .tb-links a[aria-current=page]{box-shadow:inset 0 0 0 1.5px #1b1f3b}.topbar a:focus-visible{outline:3px solid var(--accInk);outline-offset:2px}
+</style>
+</head>
+<body>
+<nav class="topbar" aria-label="Site"><a class="tb-home" href="../index.html">KitnaTax <span>kitna tax lagega?</span></a><span class="tb-links"><a href="../index.html">Calculator</a><a class="tb-guides" href="index.html">Guides</a></span></nav>
+<main class="col">
+  <p class="crumb"><a href="index.html">All guides</a></p>
+  <h1>Got a notice under section 148 or 148A? Here is what to do</h1>
+  <div class="answer">
+    <p><b>Short answer:</b> the department thinks some income for an earlier year <mark>escaped assessment</mark>. It usually starts with a <b>148A</b> notice asking you to explain, then may issue a <b>148</b> notice asking you to file a return for that year. (<a href="https://www.incometaxindia.gov.in/w/various-assessments-under-the-income-tax-law%E2%80%8B" rel="noopener">official guide</a>)</p>
+    <p>Take both seriously, reply within the time in the notice, and <mark>get a chartered accountant's help</mark>.</p>
+  </div>
+
+  <h2>Step 1: check it is genuine</h2>
+  <p>On the e-filing home page, click <b>Authenticate Notice / Order issued by ITD</b> and enter the Document Identification Number or your PAN details, plus the OTP. If it says <b>No record found</b>, do not reply to the message or pay anything through it. (<a href="https://www.incometax.gov.in/iec/foportal/help/how-to-authenticate-notice" rel="noopener">official manual</a>)</p>
+
+  <h2>Step 2: read it on the portal</h2>
+  <p>Log in and open <span class="path">Pending Actions, e-Proceedings</span>, click <b>Self</b>, then <b>View Notice</b> and <b>Notice/Letter pdf</b>. Note the section, the year it is about, the information it relies on and the reply-by date. (<a href="https://www.incometax.gov.in/iec/foportal/help/respond-to-e-proceedings" rel="noopener">official manual</a>)</p>
+
+  <h2>Step 3: pick your notice</h2>
+  <div class="pick four" role="group" aria-label="Your notice">
+    <button type="button" data-case="a" aria-pressed="true">Section 148A: asks me to explain</button>
+    <button type="button" data-case="n" aria-pressed="false">Section 148: asks me to file a return</button>
+    <button type="button" data-case="old" aria-pressed="false">It is about a very old year</button>
+    <button type="button" data-case="time" aria-pressed="false">I need more time</button>
+  </div>
+
+  <section data-show="a">
+    <h3>Reply to the show-cause notice</h3>
+    <ol class="steps">
+      <li>The notice gives the information the officer has and asks why a 148 notice should not be issued. Reply within the period it gives. (<a href="https://www.incometaxindia.gov.in/w/various-assessments-under-the-income-tax-law%E2%80%8B" rel="noopener">official guide</a>)</li>
+      <li>Check the information against your records for that year, such as bank statements, AIS and Form 26AS. See the <a href="ais-26as-mismatch.html">AIS and 26AS guide</a>.</li>
+      <li>In e-Proceedings, open the notice, click <b>Submit Response</b>, write your explanation and attach proof, each file up to 5 MB. (<a href="https://www.incometax.gov.in/iec/foportal/help/respond-to-e-proceedings" rel="noopener">official manual</a>)</li>
+      <li>The officer then passes an order deciding whether to issue a 148 notice, taking your reply into account. (<a href="https://www.incometaxindia.gov.in/w/various-assessments-under-the-income-tax-law%E2%80%8B" rel="noopener">official guide</a>)</li>
+    </ol>
+  </section>
+
+  <section data-show="n" hidden>
+    <h3>File the return the notice asks for</h3>
+    <ol class="steps">
+      <li>Use the box below for the latest date. Go by the period in the notice: it cannot be more than 3 months from the end of the month the notice was issued. (<a href="https://www.incometaxindia.gov.in/w/various-assessments-under-the-income-tax-law%E2%80%8B" rel="noopener">official guide</a>)</li>
+      <li>In e-Proceedings, open the notice and click <b>Submit Response</b>. Where the notice needs a return, click <b>Proceed</b>, select the ITR type and continue. (<a href="https://www.incometax.gov.in/iec/foportal/help/respond-to-e-proceedings" rel="noopener">official manual</a>)</li>
+      <li>Report your full income for that year. Keep the Transaction ID and Acknowledgment Number. (<a href="https://www.incometax.gov.in/iec/foportal/help/respond-to-e-proceedings" rel="noopener">official manual</a>)</li>
+      <li>Later notices, such as a <a href="notice-142-1.html">142(1) notice</a>, may follow. Answer each one.</li>
+    </ol>
+  </section>
+
+  <section data-show="old" hidden>
+    <h3>Check the time limit</h3>
+    <ol class="steps">
+      <li>For notices from 1 September 2024, a 148 notice must be issued within 3 years and 3 months from the end of the assessment year, or 5 years and 3 months if the income said to have escaped is ₹50 lakh or more. (<a href="https://www.incometaxindia.gov.in/w/various-assessments-under-the-income-tax-law%E2%80%8B" rel="noopener">official guide</a>)</li>
+      <li>The 148A notice has its own limits: 3 years from the end of the assessment year, or 5 years for ₹50 lakh or more. (<a href="https://www.incometaxindia.gov.in/w/various-assessments-under-the-income-tax-law%E2%80%8B" rel="noopener">official guide</a>)</li>
+      <li>Different limits applied to notices issued before 1 September 2024. Whether your notice is late is a legal question: raise it in your reply, with a chartered accountant's help.</li>
+    </ol>
+  </section>
+
+  <section data-show="time" hidden>
+    <h3>Ask for more time</h3>
+    <ol class="steps">
+      <li>Open the notice in e-Proceedings and click <b>Seek/View Adjournment</b>. Pick the date you need and a reason, then submit. (<a href="https://www.incometax.gov.in/iec/foportal/help/respond-to-e-proceedings" rel="noopener">official manual</a>)</li>
+      <li>Do it before the reply-by date. The officer decides whether to allow it, so keep preparing your reply.</li>
+    </ol>
+  </section>
+
+  <h2>Return deadline after a 148 notice</h2>
+  <div class="dl">
+    <label for="d">Date the 148 notice was issued</label>
+    <input type="date" id="d">
+    <div class="dates" id="dates" aria-live="polite"></div>
+  </div>
+  <p class="src" style="margin-top:8px">The latest the notice can allow is 3 months from the end of the month of issue. If the notice gives an earlier date, that date applies. (<a href="https://www.incometaxindia.gov.in/w/various-assessments-under-the-income-tax-law%E2%80%8B" rel="noopener">official guide</a>)</p>
+
+  <h2>When to get help</h2>
+  <p class="help">Always, for a 148A or 148 notice. A chartered accountant can check the information, the time limit and your reply. You can add them as an authorised representative for the proceeding on the portal. (<a href="https://www.incometax.gov.in/iec/foportal/help/respond-to-e-proceedings-faq" rel="noopener">official FAQ</a>)</p>
+
+  <h2>Official sources</h2>
+  <ul class="src">
+    <li><a href="https://www.incometaxindia.gov.in/w/various-assessments-under-the-income-tax-law%E2%80%8B" rel="noopener">Assessments under the Income-tax Act, including reassessment</a></li>
+    <li><a href="https://www.incometax.gov.in/iec/foportal/help/respond-to-e-proceedings" rel="noopener">e-Proceedings user manual</a></li>
+    <li><a href="https://www.incometax.gov.in/iec/foportal/help/respond-to-e-proceedings-faq" rel="noopener">e-Proceedings FAQs</a></li>
+    <li><a href="https://www.incometax.gov.in/iec/foportal/help/how-to-authenticate-notice" rel="noopener">Authenticate a notice issued by the department</a></li>
+    <li><a href="https://eportal.incometax.gov.in/iec/foservices/#/login" rel="noopener">Log in to the e-filing portal</a></li>
+  </ul>
+  <p class="src">Last checked 28 December 2026. This guide covers notices about years before April 2026, under the Income-tax Act, 1961.</p>
+</main>
+<footer><div class="col">
+  <p id="fresh">Loading tax rules.</p>
+  <p><b>Not official advice.</b> This guide explains the department's published steps in plain English. KitnaTax is not affiliated with the Income Tax Department. Always follow the instructions on the portal and in any letter you receive, and file only on <a href="https://www.incometax.gov.in/iec/foportal/" rel="noopener">incometax.gov.in</a>.</p>
+  <p class="foot"><a href="../index.html">Calculator</a> <a href="../privacy.html">Privacy</a> <a href="../disclaimer.html">Disclaimer</a> <a href="#" data-report>Report an error</a></p>
+</div></footer>
+<script src="../assets/site.js"></script>
+<script>
+{
+  const btns = [...document.querySelectorAll('.pick button')];
+  const secs = [...document.querySelectorAll('[data-show]')];
+  const show = c => {
+    btns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.case === c)));
+    secs.forEach(s => { s.hidden = s.dataset.show !== c; });
+  };
+  btns.forEach(b => b.addEventListener('click', () => show(b.dataset.case)));
+
+  const fmt = d => d.toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
+  // Latest return date: 3 months from the end of the month the 148 notice was issued.
+  function latest(iso, today) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
+    if (!m) return null;
+    const d = new Date(+m[1], +m[2] - 1, +m[3]);
+    if (isNaN(d) || d.getMonth() !== +m[2] - 1) return null;
+    const by = new Date(d.getFullYear(), d.getMonth() + 4, 0);
+    return { by, days: Math.round((by - today) / 864e5), future: d > today };
+  }
+  const inp = document.getElementById('d'), out = document.getElementById('dates');
+  function render() {
+    const r = latest(inp.value, new Date(new Date().toDateString()));
+    if (!r) { out.innerHTML = '<div>Enter the issue date printed on the 148 notice.</div>'; return; }
+    if (r.future) { out.innerHTML = '<div>That date is in the future. Use the issue date on the notice.</div>'; return; }
+    const left = r.days > 0 ? `${r.days} day${r.days === 1 ? '' : 's'} left, unless the notice gives an earlier date` : r.days === 0 ? 'Today is the last day' : 'Passed: get a chartered accountant\'s help now';
+    out.innerHTML = `<div>Latest date to file<b class="${r.days < 0 ? 'late' : ''}">${fmt(r.by)}</b>${left}</div>`;
+  }
+  inp.addEventListener('input', render);
+  render();
+  window.__latest = latest;
+}
+</script>
+</body>
+</html>

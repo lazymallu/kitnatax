@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Missed the ITR deadline? Belated, revised and updated returns</title>
+<meta name="description" content="Missed the income tax return deadline? The 31 December 2026 belated return date, the late fee, revising a return you filed, and the updated return (ITR-U) after that. Plain English, with official links.">
+<link rel="canonical" href="https://kitnatax.pages.dev/guides/missed-itr-deadline">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#1b1f3b">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="KitnaTax">
+<meta property="og:title" content="Missed the ITR deadline? What you can still file">
+<meta property="og:description" content="Belated return by 31 December 2026, revised return, and the updated return after that.">
+<meta property="og:url" content="https://kitnatax.pages.dev/guides/missed-itr-deadline">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the last date for a belated return for AY 2026-27?", "acceptedAnswer": {"@type": "Answer", "text": "31 December 2026, or before the assessment is completed if that is earlier. A late fee of Rs 1,000 applies if total income is up to Rs 5 lakh, and Rs 5,000 otherwise."}}, {"@type": "Question", "name": "Can I file my return after 31 December 2026?", "acceptedAnswer": {"@type": "Answer", "text": "Not as a belated return. You can file an updated return (ITR-U) within 48 months from the end of the assessment year, with additional tax. It cannot reduce your tax or increase a refund."}}, {"@type": "Question", "name": "Until when can I revise my return for AY 2026-27?", "acceptedAnswer": {"@type": "Answer", "text": "The e-filing portal's FAQ says before 31 March 2027, or before the assessment is completed if that is earlier."}}]}</script>
+<link rel="preload" href="../assets/fonts/mukta-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/fonts.css">
+<style>
+/* VOICE everyday help for a worried person: calm, exact, short
+   IDEA the letter itself: the guide reads like an annotated copy of the intimation, with a highlighter on what matters
+   PICTURE a drawn intimation summary with its three outcomes marked, then the steps for the one you pick
+   COLOUR same as the calculator: lavender-grey ground, white sheet, indigo ink, one yellow highlighter
+   TYPE Anek Latin for headings and figures, Mukta for text
+   LAYOUT one reading column up to 760px; the case picker and steps stay in that column on every width */
+:root{color-scheme:light dark;--bg:light-dark(#eceef6,#151729);--ink:light-dark(#1b1f3b,#e8e9f4);--panel:light-dark(#ffffff,#1f2238);--line:light-dark(#c9cde0,#373b5c);--mute:light-dark(#4f5476,#a9adc9);--hl:light-dark(#f7c948,#c99a12);--hlInk:#1b1f3b;--accInk:light-dark(#3a43b8,#a9b0ff);--good:light-dark(#1f7a4d,#6fd3a0);--bad:light-dark(#b3261e,#ff8f86)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Mukta,"Anek Latin",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--accInk);text-underline-offset:3px}
+.col{max-width:760px;margin:0 auto;padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.crumb{font-size:15px;margin:0 0 18px}
+h1,h2,h3,.amt{font-family:"Anek Latin",Mukta,"Anek Latin",system-ui,sans-serif}
+h1{font-size:clamp(32px,4.6vw,48px);font-weight:700;font-stretch:88%;line-height:1.04;letter-spacing:-.015em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:26px;font-weight:600;font-stretch:90%;line-height:1.15;margin:40px 0 10px;text-wrap:balance}
+h3{font-size:19px;font-weight:600;margin:0 0 4px}
+p{margin:0 0 12px}
+.answer{background:var(--panel);border-radius:6px;padding:18px 20px;border:1px solid var(--line)}
+.answer p:last-child{margin:0}
+mark{background:linear-gradient(transparent 14%,var(--hl) 14%,var(--hl) 88%,transparent 88%);color:var(--hlInk);padding:0 .1em}
+.sheet{background:var(--panel);border-radius:6px;padding:18px 20px;margin:18px 0;border:1px solid var(--line);font-size:15px}
+.sheet .head{display:flex;justify-content:space-between;gap:12px;color:var(--mute);border-bottom:1.5px dashed var(--line);padding-bottom:8px;margin-bottom:8px}
+.sheet .row{display:flex;align-items:baseline;gap:8px;padding:5px 0}
+.sheet .row::after{content:"";order:1;flex:1;border-bottom:2px dotted var(--line);transform:translateY(-4px)}
+.sheet .row b{order:2;white-space:nowrap;font-variant-numeric:tabular-nums}
+.sheet .row.key{font-weight:600}
+.sheet .row.key b{background:var(--hl);color:var(--hlInk);padding:0 6px;border-radius:3px}
+.sheet .cap{color:var(--mute);font-size:14px;margin:8px 0 0}
+.pick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0 16px}
+.pick button{min-height:56px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);border-radius:8px;font:500 16px Mukta,"Anek Latin",system-ui,sans-serif;line-height:1.2;padding:6px 10px;cursor:pointer}
+.pick button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink);font-weight:700}
+.pick button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--accInk);outline-offset:2px}
+ol.steps{padding-left:24px;margin:8px 0 0}
+ol.steps li{margin-bottom:10px}
+ol.steps li::marker{font-family:"Anek Latin",sans-serif;font-weight:700}
+.path{font-weight:600;white-space:normal}
+.src{font-size:14px}
+.dl{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px 20px}
+.dl label{display:block;font-weight:500;font-size:15px;margin-bottom:4px}
+.dl input{min-height:44px;font:17px Mukta,"Anek Latin",system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid transparent;border-bottom:1.5px solid var(--line);border-radius:4px 4px 0 0;padding:6px 12px}
+.dates{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));gap:12px;margin-top:14px}
+.dates div{font-size:14px;color:var(--mute);line-height:1.35}
+.dates b{display:block;font-family:"Anek Latin",sans-serif;font-size:22px;color:var(--ink);font-weight:600;margin-top:2px}
+.dates b.late{color:var(--bad)}
+.help{border-left:3px solid var(--hl);padding:4px 0 4px 16px}
+ul.src{padding-left:20px}
+footer{background:#1b1f3b;color:#eceef6;font-size:15px}
+footer a{color:#f7c948}
+footer .col{padding-block:28px}
+.foot{display:flex;flex-wrap:wrap;gap:8px 20px}
+.stale{background:var(--hl);color:var(--hlInk);padding:12px max(5vw,16px);font-size:16px;font-weight:500}
+.stale a{color:var(--hlInk)}
+.pick.four{grid-template-columns:repeat(auto-fit,minmax(10.5em,1fr))}
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:12px}
+.cmp input{width:100%}
+@media(max-width:600px){.pick{grid-template-columns:minmax(0,1fr)}.pick button{min-height:48px}}
+
+.topbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;max-width:760px;margin:0 auto;padding:14px max(5vw,16px) 0}.topbar .tb-home{font-family:"Anek Latin",Mukta,sans-serif;font-weight:700;font-size:22px;letter-spacing:-.01em;color:var(--ink);text-decoration:none}.topbar .tb-home span{font-family:Mukta,sans-serif;font-weight:400;font-size:16px;color:var(--mute);margin-left:8px}.topbar .tb-links{display:flex;gap:8px}.topbar .tb-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:22px;font-weight:600;font-size:16px;text-decoration:none;color:var(--ink);border:1.5px solid currentColor}.topbar .tb-links a.tb-guides{background:var(--hl);color:#1b1f3b;border-color:var(--hl)}.topbar .tb-links a[aria-current=page]{box-shadow:inset 0 0 0 1.5px #1b1f3b}.topbar a:focus-visible{outline:3px solid var(--accInk);outline-offset:2px}
+.dl select{width:100%;max-width:100%;min-height:44px;font:17px Mukta,"Anek Latin",system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid transparent;border-bottom:1.5px solid var(--line);border-radius:4px 4px 0 0;padding:6px 12px}
+</style>
+</head>
+<body>
+<nav class="topbar" aria-label="Site"><a class="tb-home" href="../index.html">KitnaTax <span>kitna tax lagega?</span></a><span class="tb-links"><a href="../index.html">Calculator</a><a class="tb-guides" href="index.html">Guides</a></span></nav>
+<main class="col">
+  <p class="crumb"><a href="index.html">All guides</a></p>
+  <h1>Missed the ITR deadline? What you can still file</h1>
+  <div class="answer">
+    <p><b>Short answer:</b> for income earned from April 2025 to March 2026 (assessment year 2026-27), you can still file a <b>belated return</b> until <mark>31 December 2026</mark>, with a late fee. (<a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns" rel="noopener">official FAQ</a>)</p>
+    <p>After that, the only way is an <b>updated return</b> (ITR-U), which costs <mark>extra tax of 25% or more</mark> and cannot be used to claim a refund. (<a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/%20income%20tax%20returns-faq" rel="noopener">official FAQ</a>)</p>
+  </div>
+
+  <h2>Step 1: find your year and what is still open</h2>
+  <div class="dl">
+    <label for="fy">Income earned in</label>
+    <select id="fy">
+      <option value="2025">April 2025 to March 2026 (AY 2026-27)</option>
+      <option value="2024">April 2024 to March 2025 (AY 2025-26)</option>
+      <option value="2023">April 2023 to March 2024 (AY 2024-25)</option>
+      <option value="2022">April 2022 to March 2023 (AY 2023-24)</option>
+    </select>
+    <div class="dates" id="dates" aria-live="polite"></div>
+  </div>
+  <p class="src" style="margin-top:8px">Dates are from the department's FAQs for returns under the Income-tax Act, 1961. Belated and revised returns for AY 2025-26 or earlier cannot be filed after 1 April 2026; updated returns still can. (<a href="https://www.incometaxindia.gov.in/documents/81799/11848482/Updated-FQAs-on-Interplay&Transitions.pdf" rel="noopener">transition FAQ</a>) The updated return window is 48 months from the end of the assessment year. (<a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/%20income%20tax%20returns-faq" rel="noopener">official FAQ</a>)</p>
+
+  <h2>Step 2: pick your situation</h2>
+  <div class="pick four" role="group" aria-label="Your situation">
+    <button type="button" data-case="belated" aria-pressed="true">I have not filed for 2025-26</button>
+    <button type="button" data-case="revise" aria-pressed="false">I filed but made a mistake</button>
+    <button type="button" data-case="updated" aria-pressed="false">I missed an older year, or 31 December has passed</button>
+    <button type="button" data-case="refund" aria-pressed="false">I missed it but a refund is due</button>
+  </div>
+
+  <section data-show="belated">
+    <h3>File a belated return by 31 December 2026</h3>
+    <ol class="steps">
+      <li>Check your income against AIS and Form 26AS first. See the <a href="ais-26as-mismatch.html">AIS and 26AS guide</a>.</li>
+      <li>File by 31 December 2026, or before the assessment is completed if that is earlier. File it as a belated return under section 139(4). (<a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns" rel="noopener">official FAQ</a>)</li>
+      <li>Pay the late fee with the return: <b>₹1,000</b> if your total income is up to ₹5 lakh, <b>₹5,000</b> otherwise. (<a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns" rel="noopener">official FAQ</a>)</li>
+      <li>E-verify within 30 days. A return that is never verified is treated as invalid. (<a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/itr-v-faqs30-days-timeline-e-verification-returns" rel="noopener">official FAQ</a>)</li>
+    </ol>
+  </section>
+
+  <section data-show="revise" hidden>
+    <h3>File a revised return</h3>
+    <ol class="steps">
+      <li>For assessment year 2026-27, the portal's FAQ says you can revise before 31 March 2027, or before the assessment is completed if that is earlier. (<a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns" rel="noopener">official FAQ</a>)</li>
+      <li>File the full return again with the mistake fixed, as a revised return under section 139(5). (<a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns" rel="noopener">official FAQ</a>)</li>
+      <li>Budget 2026 proposed a fee for a revision made more than nine months after the tax year ends: ₹1,000 if total income is up to ₹5 lakh, ₹5,000 otherwise. (<a href="https://www.incometaxindia.gov.in/documents/20117/15766092/FAQs-Budget-2026.pdf/ff3d0e10-88a0-b11f-3c27-b58375974227" rel="noopener">Budget 2026 FAQ</a>)</li>
+      <li>E-verify the revised return within 30 days. (<a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/itr-v-faqs30-days-timeline-e-verification-returns" rel="noopener">official FAQ</a>)</li>
+    </ol>
+  </section>
+
+  <section data-show="updated" hidden>
+    <h3>File an updated return (ITR-U)</h3>
+    <ol class="steps">
+      <li>You can file it whether or not you filed a return for that year, within 48 months from the end of the assessment year. Only one updated return is allowed for each year. (<a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/%20income%20tax%20returns-faq" rel="noopener">official FAQ</a>)</li>
+      <li>You pay the tax, interest and additional tax: 25% of the tax and interest if filed in the first 12 months after the assessment year ends, then 50%, 60% and 70% in each later year. (<a href="https://www.incometaxindia.gov.in/documents/20117/15766092/FAQs-Budget-2026.pdf/ff3d0e10-88a0-b11f-3c27-b58375974227" rel="noopener">Budget 2026 FAQ</a>)</li>
+      <li>It cannot lower your tax, raise a refund or show a bigger loss. Use it only to add income or pay tax you missed. (<a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/%20income%20tax%20returns-faq" rel="noopener">official FAQ</a>)</li>
+      <li>E-verify it once filed. The box above shows the rate for your year today.</li>
+    </ol>
+  </section>
+
+  <section data-show="refund" hidden>
+    <h3>If a refund is due</h3>
+    <ol class="steps">
+      <li>For 2025-26, file a belated return by 31 December 2026 and claim the refund. (<a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns" rel="noopener">official FAQ</a>)</li>
+      <li>After that date, an updated return cannot increase a refund, so it will not get your money back. (<a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/%20income%20tax%20returns-faq" rel="noopener">official FAQ</a>) If a large refund is at stake, ask a chartered accountant about your options.</li>
+      <li>Once you have filed, see the <a href="refund-not-received.html">refund guide</a>.</li>
+    </ol>
+  </section>
+
+  <h2>When to get help</h2>
+  <p class="help">Get a chartered accountant or a filing service if you have a notice for the year, such as a <a href="notice-142-1.html">142(1) notice</a>, if you missed several years, or if you have capital gains or business income to add.</p>
+
+  <h2>Official sources</h2>
+  <ul class="src">
+    <li><a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns" rel="noopener">Income tax returns, FAQs (deadlines and late fee)</a></li>
+    <li><a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/%20income%20tax%20returns-faq" rel="noopener">Income tax returns FAQs (updated returns)</a></li>
+    <li><a href="https://www.incometaxindia.gov.in/documents/81799/11848482/Updated-FQAs-on-Interplay&Transitions.pdf" rel="noopener">FAQs on the move to the Income-tax Act, 2025 (PDF)</a></li>
+    <li><a href="https://www.incometaxindia.gov.in/documents/20117/15766092/FAQs-Budget-2026.pdf/ff3d0e10-88a0-b11f-3c27-b58375974227" rel="noopener">Budget 2026 FAQs (PDF)</a></li>
+    <li><a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/itr-v-faqs30-days-timeline-e-verification-returns" rel="noopener">30 days to e-verify, FAQs</a></li>
+    <li><a href="https://eportal.incometax.gov.in/iec/foservices/#/login" rel="noopener">Log in to the e-filing portal</a></li>
+  </ul>
+  <p class="src">Last checked 28 December 2026. This guide covers returns for years before April 2026, filed under the Income-tax Act, 1961.</p>
+</main>
+<footer><div class="col">
+  <p id="fresh">Loading tax rules.</p>
+  <p><b>Not official advice.</b> This guide explains the department's published steps in plain English. KitnaTax is not affiliated with the Income Tax Department. Always follow the instructions on the portal and in any letter you receive, and file only on <a href="https://www.incometax.gov.in/iec/foportal/" rel="noopener">incometax.gov.in</a>.</p>
+  <p class="foot"><a href="../index.html">Calculator</a> <a href="../privacy.html">Privacy</a> <a href="../disclaimer.html">Disclaimer</a> <a href="#" data-report>Report an error</a></p>
+</div></footer>
+<script src="../assets/site.js"></script>
+<script>
+{
+  const btns = [...document.querySelectorAll('.pick button')];
+  const secs = [...document.querySelectorAll('[data-show]')];
+  const show = c => {
+    btns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.case === c)));
+    secs.forEach(s => { s.hidden = s.dataset.show !== c; });
+  };
+  btns.forEach(b => b.addEventListener('click', () => show(b.dataset.case)));
+
+  const fmt = d => d.toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
+  // fy = year the financial year starts. The assessment year ends 31 March, two years later.
+  // Belated: 31 December after the year ends. Revised: end of the assessment year. Both closed for AY 2025-26 and earlier from 1 April 2026.
+  // Updated return: 48 months from the end of the assessment year; extra tax 25%, 50%, 60%, 70% by each 12 months.
+  function options(fy, today) {
+    fy = Number(fy);
+    if (!Number.isInteger(fy) || fy < 2000 || fy > 2100) return null;
+    const ayEnd = new Date(fy + 2, 2, 31), cut = new Date(2026, 3, 1);
+    const belated = new Date(fy + 1, 11, 31), revised = ayEnd;
+    const old = fy + 1 < 2026;
+    const bOpen = !old && today <= belated, rOpen = !old && today <= revised;
+    const uEnd = new Date(fy + 6, 2, 31);
+    let rate = null;
+    if (today > ayEnd && today <= uEnd) {
+      const m = (today.getFullYear() - ayEnd.getFullYear()) * 12 + today.getMonth() - ayEnd.getMonth() - (today.getDate() > ayEnd.getDate() ? 0 : 1);
+      rate = [25, 50, 60, 70][Math.min(3, Math.floor(m / 12))];
+    }
+    return { belated, revised, uEnd, bOpen, rOpen, uOpen: today <= uEnd, rate, beforeAyEnd: today <= ayEnd, days: Math.round((belated - today) / 864e5) };
+  }
+  const sel = document.getElementById('fy'), out = document.getElementById('dates');
+  function render() {
+    const r = options(sel.value, new Date(new Date().toDateString()));
+    if (!r) { out.innerHTML = '<div>Pick a year.</div>'; return; }
+    const b = r.bOpen ? `<div>Belated return by<b>${fmt(r.belated)}</b>${r.days > 0 ? r.days + ' day' + (r.days === 1 ? '' : 's') + ' left' : 'Today is the last day'}, with the late fee</div>` : '<div>Belated return<b class="late">Closed</b>The last date has passed</div>';
+    const v = r.rOpen ? `<div>Revise a filed return by<b>${fmt(r.revised)}</b>As per the portal FAQ</div>` : '<div>Revised return<b class="late">Closed</b>The last date has passed</div>';
+    const u = !r.uOpen ? '<div>Updated return<b class="late">Closed</b>The 48-month window has passed</div>' : r.beforeAyEnd ? `<div>Updated return open until<b>${fmt(r.uEnd)}</b>For this year, use a belated or revised return while they are open</div>` : `<div>Updated return, extra tax today<b>${r.rate}%</b>Open until ${fmt(r.uEnd)}</div>`;
+    out.innerHTML = b + v + u;
+  }
+  sel.addEventListener('change', render);
+  render();
+  window.__options = options;
+}
+</script>
+</body>
+</html>

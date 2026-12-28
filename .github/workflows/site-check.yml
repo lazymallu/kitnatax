@@ -36,6 +36,12 @@ jobs:
         run: node test/demand-guide.js
       - name: 142(1) notice guide tests
         run: node test/notice-guide.js
+      - name: Missed deadline guide tests
+        run: node test/deadline-guide.js
+      - name: Investment proofs guide tests
+        run: node test/proofs-guide.js
+      - name: Reassessment guide tests
+        run: node test/reassessment-guide.js
       - name: Guides list and top bar
         run: node test/guides-index.js
       - name: Page stress test
