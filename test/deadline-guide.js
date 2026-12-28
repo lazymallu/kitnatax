@@ -13,8 +13,9 @@ r=O(2024,D(2026,11,28));ok(!r.bOpen&&!r.rOpen&&r.rate===25&&ymd(r.uEnd)==='2030-
 ok(O(2023,D(2026,11,28)).rate===50,'AY 2024-25: 50%');ok(O(2022,D(2026,11,28)).rate===60,'AY 2023-24: 60%');
 ok(O(2024,D(2026,2,31)).bOpen===false,'AY 2025-26 belated never shown as open here');
 for(const bad of ['', 'abc', null, undefined, '1999', '2025.5', '<script>'])ok(O(bad,D(2026,11,28))===null,'junk year '+bad);
+{const t=d.querySelector('[data-show=revise]').textContent;ok(/after that carries a fee: ₹1,000/.test(t)&&/₹5,000 otherwise/.test(t)&&!/proposed/.test(t),'late revision fee stated as law');ok(d.querySelector('a[href="https://www.incometaxindia.gov.in/w/section-234i"]'),'links section 234-I');}
 const sel=d.getElementById('fy'),out=d.getElementById('dates');
-for(const o of [...sel.options]){sel.value=o.value;sel.dispatchEvent(new w.Event('change'));const t=out.textContent;ok(t.length>20&&!/NaN|undefined|Invalid/.test(t)&&out.children.length===3,'render '+o.value+': '+t.slice(0,60));}
+for(const o of [...sel.options]){sel.value=o.value;sel.dispatchEvent(new w.Event('change'));const t=out.textContent;ok(o.value!=='2025'||/fee from 1 January 2027/.test(t)||/Closed/.test(t),'fee date in box');ok(t.length>20&&!/NaN|undefined|Invalid/.test(t)&&out.children.length===3,'render '+o.value+': '+t.slice(0,60));}
 const links=[...d.querySelectorAll('a[href^=http]')].map(a=>a.href);
 ok(links.filter(u=>!/^https:\/\/kitnatax\.pages\.dev\/|^https:\/\/github\.com\/lazymallu\/kitnatax\/issues\//.test(u)).every(u=>/^https:\/\/(www\.|eportal\.)?incometax(india)?\.gov\.in\//.test(u)),'all outside links official');
 ok([...d.querySelectorAll('a[href^=http]')].every(a=>a.rel.includes('noopener')||/kitnatax|github/.test(a.href)),'outside links noopener');

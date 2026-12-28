@@ -1,0 +1,23 @@
+[
+  { "url": "https://www.incometaxindia.gov.in/w/section-19-206", "usedOn": "calculator", "mustContain": ["75000", "50000"] },
+  { "url": "https://www.incometaxindia.gov.in/w/section-124-98", "usedOn": "calculator", "mustContain": ["14%", "10%", "50000"] },
+  { "url": "https://www.incometaxindia.gov.in/w/section-153-90", "usedOn": "calculator", "mustContain": ["10000", "50000"] },
+  { "url": "https://www.incometaxindia.gov.in/w/section-22-218", "usedOn": "calculator", "mustContain": ["200000"] },
+  { "url": "https://www.incometaxindia.gov.in/w/rule-279-1", "usedOn": "calculator", "mustContain": ["Hyderabad", "Pune", "Ahmedabad", "Bengaluru"] },
+  { "url": "https://www.incometaxindia.gov.in/w/section-3-257", "usedOn": "calculator", "mustContain": ["37%", "25%", "4%"] },
+  { "url": "https://www.incometaxindia.gov.in/w/section-428-6", "usedOn": "calculator", "mustContain": ["nine months", "1000", "5000"] },
+  { "url": "https://www.incometaxindia.gov.in/w/section-234i", "usedOn": "missed-itr-deadline", "mustContain": ["nine months", "one thousand rupees", "five thousand rupees"] },
+  { "url": "https://www.incometaxindia.gov.in/w/section-140b-5", "usedOn": "missed-itr-deadline", "mustContain": ["twenty-five per cent", "fifty per cent", "sixty per cent", "seventy per cent"] },
+  { "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns", "usedOn": "missed-itr-deadline", "mustContain": ["31st December 2026"] },
+  { "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/%20income%20tax%20returns-faq", "usedOn": "missed-itr-deadline", "mustContain": ["forty-eight months"] },
+  { "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/itr-v-faqs30-days-timeline-e-verification-returns", "usedOn": "missed-itr-deadline, refund-not-received", "mustContain": ["30 days from the date of filing"] },
+  { "url": "https://www.incometaxindia.gov.in/w/time-limit-for-issuing-different-income-tax-notices-and-completion-of-the-assessment%E2%80%8B", "usedOn": "refund-not-received", "mustContain": ["Within 9 months"] },
+  { "url": "https://www.incometaxindia.gov.in/w/section-244a-40", "usedOn": "refund-not-received", "mustContain": ["one-half per cent", "ten per cent"] },
+  { "url": "https://www.incometax.gov.in/iec/foportal/help/my-bank-account-faq", "usedOn": "refund-not-received", "mustContain": ["10 - 12 working days"] },
+  { "url": "https://www.incometax.gov.in/iec/foportal/faqs/response-defective-notice-1399", "usedOn": "defective-return-139-9", "mustContain": ["15 days"] },
+  { "url": "https://www.incometax.gov.in/iec/foportal/help/perform-rectification-faq", "usedOn": "intimation-143-1", "mustContain": ["within 4 years", "15-digit"] },
+  { "url": "https://www.incometaxindia.gov.in/w/section-220-63", "usedOn": "outstanding-tax-demand", "mustContain": ["thirty days", "one per cent"] },
+  { "url": "https://www.incometaxindia.gov.in/w/section-142-2", "usedOn": "notice-142-1", "mustContain": ["three years prior"] },
+  { "url": "https://www.incometax.gov.in/iec/foportal/help/respond-to-e-proceedings", "usedOn": "notice-142-1, reassessment-148, defective-return-139-9", "mustContain": ["5 MB", "4000 characters", "Seek/View Adjournment"] },
+  { "url": "https://www.incometaxindia.gov.in/w/various-assessments-under-the-income-tax-law%E2%80%8B", "usedOn": "reassessment-148", "mustContain": ["3 years and 3 months", "5 years and 3 months", "not exceeding 3 months"] }
+]
