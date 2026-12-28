@@ -1,4 +1,4 @@
-Run all of these before every release (GitHub runs them automatically on every push and every Monday):
+Run all of these before every release (GitHub runs them automatically on every push and every day):
   node tests.js                    hand-worked examples for the current year
   cd test && node compare.js 20000 20,000 random people vs an independent Python reference (both read rules/*.json)
   cd test && node stress.js        junk inputs, every boundary, no tax cliffs, monotonic, speed

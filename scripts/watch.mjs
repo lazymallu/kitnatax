@@ -1,4 +1,4 @@
-// Weekly health check. Node 18+, no installs. Exit code 1 = something needs a human.
+// Daily health check. Node 18+, no installs. Exit code 1 = something needs a human.
 // 1. Rules freshness: fails from 1 April after the current rules' last valid day.
 // 2. Official rate pages: each must still contain the numbers we use; flags when a new year's rates appear.
 // 3. Every outside link on the site: 404/410 = broken (fail); blocked or timed out = warning only.
@@ -26,14 +26,15 @@ async function get(url) {
   }
 }
 
-// 2. Official pages that hold our numbers
-for (const w of rules.watch || []) {
+// 2. Official pages that hold our numbers: tax rates (rules file) and facts stated in the guides (facts.json)
+const facts = JSON.parse(fs.readFileSync(path.join(root, 'scripts/facts.json'), 'utf8'));
+for (const w of [...(rules.watch || []), ...facts]) {
   const r = await get(w.url);
   if (r.status === 404 || r.status === 410) { fails.push(`Official page gone (${r.status}): ${w.url}`); continue; }
   if (r.status !== 200) { warns.push(`Could not read official page (${r.status || r.error}), check by hand: ${w.url}`); continue; }
   const body = norm(r.text);
   const missing = (w.mustContain || []).filter(s => !body.includes(s.replace(/[,\s]/g, '')));
-  if (missing.length) fails.push(`Official page no longer shows ${missing.join(', ')}: rates may have changed. ${w.url}`);
+  if (missing.length) fails.push(`Official page no longer shows ${missing.join(', ')}: rates or rules may have changed. ${w.usedOn ? `Used on ${w.usedOn}. ` : ''}${w.url}`);
   const signals = (w.newYearSignal || []).filter(s => body.includes(s.replace(/[,\s]/g, '')));
   if (signals.length) warns.push(`Official page now mentions ${signals.join(', ')}: next year's rates may be out. ${w.url}`);
   if (!missing.length) oks.push(`Numbers still match: ${w.url}`);

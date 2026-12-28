@@ -1,9 +1,9 @@
-# Free on GitHub. Runs every Monday 09:00 IST and on every push.
+# Free on GitHub. Runs every day 09:07 IST and on every push.
 # A failed run means something needs a human: open the run to read the summary.
 name: Site check
 on:
   schedule:
-    - cron: '30 3 * * 1'
+    - cron: '37 3 * * *'
   push:
   workflow_dispatch:
 permissions:
