@@ -34,6 +34,8 @@ jobs:
         run: node test/defective-guide.js
       - name: Tax demand guide tests
         run: node test/demand-guide.js
+      - name: 142(1) notice guide tests
+        run: node test/notice-guide.js
       - name: Guides list and top bar
         run: node test/guides-index.js
       - name: Page stress test
