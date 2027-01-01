@@ -10,6 +10,7 @@
   { "url": "https://www.incometaxindia.gov.in/w/section-140b-5", "usedOn": "missed-itr-deadline", "mustContain": ["twenty-five per cent", "fifty per cent", "sixty per cent", "seventy per cent"] },
   { "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns", "usedOn": "missed-itr-deadline", "mustContain": ["31st December 2026"] },
   { "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/%20income%20tax%20returns-faq", "usedOn": "missed-itr-deadline", "mustContain": ["forty-eight months"] },
+  { "url": "https://www.incometax.gov.in/iec/foportal/help/raise-e-filing-service-requests-um", "usedOn": "missed-itr-deadline", "mustContain": ["139(9A)", "119(2)(b)"] },
   { "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/itr-v-faqs30-days-timeline-e-verification-returns", "usedOn": "missed-itr-deadline, refund-not-received", "mustContain": ["30 days from the date of filing"] },
   { "url": "https://www.incometaxindia.gov.in/w/time-limit-for-issuing-different-income-tax-notices-and-completion-of-the-assessment%E2%80%8B", "usedOn": "refund-not-received", "mustContain": ["Within 9 months"] },
   { "url": "https://www.incometaxindia.gov.in/w/section-244a-40", "usedOn": "refund-not-received", "mustContain": ["one-half per cent", "ten per cent"] },
